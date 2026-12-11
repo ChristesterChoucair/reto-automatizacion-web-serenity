@@ -20,8 +20,7 @@ Proyecto de automatización de pruebas funcionales End-to-End sobre la aplicaci�
 * `src/test/java/com/co/choucair/runners/SauceDemoRunner.java`: Runner de ejecución.
 
 ## Ejecución de las Pruebas
-1. Clonar el repositorio:
-   git clone https://github.com
+1. Clonar el repositorio: `git clone https://github.com`
 2. Ejecutar las pruebas y generar el reporte:
    ./gradlew test aggregate
 3. Abrir el reporte HTML generado en:
